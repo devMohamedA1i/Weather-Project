@@ -1,7 +1,18 @@
-# Weather-Project
+# React Weather App
 
-![Weather-Project](weatherProject.gif)
+A real-time weather lookup application built with React displaying current conditions, temperature, and location details.
 
+## Tech Stack
 
-FYI API ID in the changed so for test please use ur account API ID to be able to work
+- JavaScript, CSS3, React
 
+## Structure
+
+```text
+├── search/
+├── weather/
+```
+
+## Preview
+
+![React Weather App Preview](weatherProject.gif)
